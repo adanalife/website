@@ -84,7 +84,7 @@ repos:
         files: '^(source/_redirects|s3_website\.yml)$'
         pass_filenames: false
 
-  # Text colours the site paints come from tokens in _theme.scss. A pair that
+  # Text colors the site paints come from tokens in _theme.scss. A pair that
   # falls under WCAG AA reads fine to whoever picked it and is invisible in the
   # diff — this measures them so a Lighthouse run isn't the first to notice.
   - repo: local
