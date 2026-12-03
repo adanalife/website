@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# Every colour the site paints text in comes from a token in
+# Every color the site paints text in comes from a token in
 # source/assets/_theme.scss, as a light-dark() pair or once per theme block. A
 # pair that falls under WCAG AA (4.5:1 for the body sizes this site uses —
 # nothing is large enough or bold enough to qualify for the 3:1 allowance) is
@@ -33,7 +33,7 @@ def contrast(fg, bg)
   (light + 0.05) / (dark + 0.05)
 end
 
-# `#abc` and `#aabbcc` are the same colour; everything else (a named colour, a
+# `#abc` and `#aabbcc` are the same color; everything else (a named color, a
 # var() indirection) has no luminance this script can read, so it says so rather
 # than skipping the pair silently.
 def expand(value, token, theme)
