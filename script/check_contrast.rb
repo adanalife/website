@@ -41,7 +41,7 @@ def expand(value, token, theme)
   return hex.chars.map { |c| c * 2 }.join if hex.match?(/\A\h{3}\z/)
   return hex if hex.match?(/\A\h{6}\z/)
 
-  abort "#{token} in #{theme} is `#{value.strip}`, which is not a hex colour — " \
+  abort "#{token} in #{theme} is `#{value.strip}`, which is not a hex color — " \
         'this check can only measure hex values.'
 end
 
