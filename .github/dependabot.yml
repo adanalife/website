@@ -65,6 +65,11 @@ updates:
       default-days: 7
       semver-major-days: 14
     rebase-strategy: disabled
+    # anthropic only backs script/ingest-image and releases near-weekly, so only
+    # its majors open a PR; security updates still arrive on their own.
+    ignore:
+      - dependency-name: anthropic
+        update-types: ["version-update:semver-minor", "version-update:semver-patch"]
   - package-ecosystem: npm
     directory: /worker
     schedule:
