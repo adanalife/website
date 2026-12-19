@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.1](https://github.com/adanalife/website/compare/v1.13.0...v1.13.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* **redirects:** point /youtube at the [@adanalife](https://github.com/adanalife)_ handle ([#389](https://github.com/adanalife/website/issues/389)) ([f24266f](https://github.com/adanalife/website/commit/f24266fa35ea3e13950ff73fbd4128320afa735a))
+
 ## [1.13.0](https://github.com/adanalife/website/compare/v1.12.0...v1.13.0) (2026-11-16)
 
 
