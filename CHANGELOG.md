@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.13.2](https://github.com/adanalife/website/compare/v1.13.1...v1.13.2) (2026-12-24)
+
+
+### Bug Fixes
+
+* **about:** show the About photo on narrow screens ([#378](https://github.com/adanalife/website/issues/378)) ([8a88541](https://github.com/adanalife/website/commit/8a88541c905e0589cb450aad257b5abf08425d17))
+* **feed:** write in-site links and images in the feed as full URLs ([#377](https://github.com/adanalife/website/issues/377)) ([e24972a](https://github.com/adanalife/website/commit/e24972ac283a0a1e599558d6bc2bb820ff790780))
+
 ## [1.13.1](https://github.com/adanalife/website/compare/v1.13.0...v1.13.1) (2026-12-19)
 
 
