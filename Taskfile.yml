@@ -44,7 +44,7 @@ tasks:
   deploy:stage:
     desc: Deploy build/ to Cloudflare Pages staging (dana-lol-staging)
     cmds:
-      - npx wrangler pages deploy build/ --project-name dana-lol-staging
+      - npx wrangler pages deploy build/ --project-name dana-lol-staging --branch main
 
   release:stage:
     desc: Build and deploy to Cloudflare Pages staging
